@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>رامي ورانيا – دعوة زواج</title>
+<meta property="og:title" content="رامي ورانيا – دعوة زواج 🥁">
+<meta property="og:description" content="اضرب الدلوكة وافتح الدعوة">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg1:#2b1012;--bg2:#120708;--gold:#e2b65c;--henna:#a8321f;--paper:#f7eedb;--paper2:#ecdcbc;--ink:#3b2416;--ink2:#7a4e2e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{min-height:100vh;background:radial-gradient(90% 60% at 50% 30%,#4a1c17 0%,var(--bg1) 45%,var(--bg2) 100%) fixed;color:#f6e9d6;font:16px/1.7 Tajawal,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+.pattern{position:fixed;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 4l8 14-8 14-8-14zM30 32l8 14-8 10-8-10z' fill='none' stroke='%23e2b65c' stroke-width='1.2'/%3E%3Ccircle cx='0' cy='30' r='3' fill='%23e2b65c'/%3E%3Ccircle cx='60' cy='30' r='3' fill='%23e2b65c'/%3E%3C/svg%3E")}
+.lamps{position:fixed;top:0;left:0;right:0;height:70px;pointer-events:none;display:flex;justify-content:space-around}
+.lamps i{width:10px;height:10px;margin-top:28px;border-radius:50%;background:#ffd27a;box-shadow:0 0 14px 5px rgba(255,200,100,.55);animation:glow 2.4s ease-in-out infinite alternate}
+.lamps i:nth-child(2n){animation-delay:1.2s;margin-top:40px}
+@keyframes glow{to{opacity:.45}}
+#scene{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:70px 16px 40px;text-align:center;position:relative}
+.kicker{font:700 clamp(28px,8vw,40px)/1.2 "Aref Ruqaa",serif;color:var(--gold);margin:0}
+.line{min-height:3.4em;margin:0;font:400 clamp(20px,5.5vw,26px)/1.5 "Aref Ruqaa",serif;color:#f6e9d6;display:flex;align-items:center;justify-content:center}
+.line span{animation:rise .5s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}}
+.drumwrap{position:relative;width:min(60vw,230px);aspect-ratio:200/260;border:0;padding:0;background:none;cursor:pointer;border-radius:30px}
+.drumwrap:focus-visible{outline:3px solid var(--gold);outline-offset:8px}
+.drum{width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 20px 22px rgba(0,0,0,.55));transform-origin:50% 100%}
+.hit .drum{animation:hit .28s cubic-bezier(.3,1.6,.5,1)}
+@keyframes hit{30%{transform:scale(1.06,.92)}}
+.ring{position:absolute;left:50%;top:14%;width:70%;aspect-ratio:3/1;border:3px solid var(--gold);border-radius:50%;transform:translate(-50%,-50%) scale(.6);opacity:.9;pointer-events:none;animation:ring .9s ease-out forwards}
+@keyframes ring{to{transform:translate(-50%,-50%) scale(2.6);opacity:0}}
+.dots{display:flex;gap:12px;justify-content:center;margin:6px 0 0}
+.dots b{width:14px;height:14px;border-radius:50%;border:2px solid var(--gold);transition:background .3s,transform .3s}
+.dots b.on{background:var(--gold);transform:scale(1.2)}
+.hint{margin:0;font-size:15px;color:#e8cfae;opacity:.85}
+.gone{animation:out .7s ease-in forwards}
+@keyframes out{to{opacity:0;transform:scale(.85) translateY(20px)}}
+#inv{position:relative;padding:40px 14px 30px;display:flex;justify-content:center}
+.card{width:min(100%,460px);background:linear-gradient(var(--paper),var(--paper2));color:var(--ink);text-align:center;border-radius:6px;padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.55);opacity:0;transform:translateY(40px) scale(.94);transition:opacity .7s,transform .9s cubic-bezier(.2,.9,.3,1.2)}
+.open .card{opacity:1;transform:none}
+.frame{border:1.5px solid var(--gold);outline:1px solid var(--gold);outline-offset:-7px;border-radius:3px;padding:30px clamp(18px,6vw,38px) 26px;position:relative}
+.frame::before,.frame::after{content:"";position:absolute;width:44px;height:44px;border:3px solid var(--henna);border-radius:50%;clip-path:inset(0 50% 50% 0)}
+.frame::before{top:-6px;right:-6px;transform:rotate(90deg)}.frame::after{bottom:-6px;left:-6px;transform:rotate(-90deg)}
+.bism{font:400 22px/1.3 "Aref Ruqaa",serif;margin:0 0 6px;color:var(--ink2)}
+.ayah{font-size:15px;margin:0 0 16px;color:var(--ink2)}
+.lead{margin:0;font-size:17px}
+.names{font:700 clamp(40px,12vw,56px)/1.15 "Aref Ruqaa",serif;margin:14px 0 6px;color:var(--henna);text-wrap:balance}
+.names span{display:block;font-size:.5em;color:#a9822f;margin:2px 0}
+.orn{display:block;width:150px;height:14px;margin:10px auto;color:var(--henna)}
+.date{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin:20px auto 6px;max-width:330px}
+.date .side{border-block:1.5px solid var(--ink2);padding:6px 0;font-weight:500}
+.date .day{font:700 52px/1 Tajawal,sans-serif;color:var(--henna)}
+.time{margin:4px 0 0;font-weight:500}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0 8px}
+.count div{background:rgba(168,50,31,.08);border:1px solid rgba(168,50,31,.28);border-radius:10px;padding:8px 2px}
+.count b{display:block;font:700 26px/1.1 Tajawal,sans-serif;color:var(--henna);font-variant-numeric:tabular-nums}
+.count small{font-size:13px;color:var(--ink2)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;font:700 16px Tajawal,sans-serif;text-decoration:none;background:var(--henna);color:#fbeedd;box-shadow:0 3px 0 #6b1d12;border:0;cursor:pointer}
+.btn.alt{background:transparent;color:var(--henna);border:1.5px solid var(--henna);box-shadow:none}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.close{font:400 22px/1.4 "Aref Ruqaa",serif;margin:20px 0 0;color:var(--ink2)}
+.foot{text-align:center;padding:0 16px 80px}
+.again{background:none;border:0;color:#f0dcc0;font:500 14px Tajawal,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.confetti i{position:absolute;top:-20px;width:9px;height:14px;border-radius:2px;animation:fall var(--d) cubic-bezier(.3,.6,.5,1) var(--w) forwards}
+@keyframes fall{to{transform:translate(var(--x),110vh) rotate(var(--r))}}
+.music{position:fixed;bottom:16px;left:16px;z-index:6;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--gold);background:rgba(30,10,10,.85);color:#f6e9d6;font:500 15px Tajawal,sans-serif;cursor:pointer;backdrop-filter:blur(4px)}
+.music:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+</style>
+</head>
+<body>
+<div class="pattern"></div>
+<div class="lamps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<main id="scene">
+ <p class="kicker">عندنا فرح!</p>
+ <p class="line" id="line"><span>اضرب الدلوكة ٣ مرات…</span></p>
+ <button class="drumwrap" id="drum" aria-label="اضرب الدلوكة">
+  <svg class="drum" viewBox="0 0 200 260" aria-hidden="true">
+   <defs>
+    <linearGradient id="clay" x1="0" x2="1"><stop offset="0" stop-color="#7a3a1e"/><stop offset=".4" stop-color="#c9774a"/><stop offset=".7" stop-color="#b8643a"/><stop offset="1" stop-color="#6b301a"/></linearGradient>
+    <radialGradient id="skin" cx=".45" cy=".4"><stop offset="0" stop-color="#f4dfb8"/><stop offset=".8" stop-color="#d9b47e"/><stop offset="1" stop-color="#a87d4a"/></radialGradient>
+   </defs>
+   <path d="M28 42C28 90 72 120 78 168C80 190 62 214 58 248H142C138 214 120 190 122 168C128 120 172 90 172 42Z" fill="url(#clay)"/>
+   <path d="M34 62C44 84 62 98 72 112H128C138 98 156 84 166 62Z" fill="#2a1410" opacity=".85"/>
+   <path d="M40 66l10 18 10-18zM60 66l10 18 10-18zM80 66l10 18 10-18zM100 66l10 18 10-18zM120 66l10 18 10-18zM140 66l10 18 10-18z" fill="#e2b65c"/>
+   <path d="M58 92h84M66 102h68" stroke="#f4dfb8" stroke-width="2" stroke-dasharray="4 5"/>
+   <g stroke="#3a1c10" stroke-width="1.6" opacity=".7"><path d="M40 44L52 64M64 46L72 64M88 48L92 64M112 48L108 64M136 46L128 64M160 44L148 64"/></g>
+   <path d="M74 176h52" stroke="#e2b65c" stroke-width="5"/>
+   <path d="M66 216h68" stroke="#2a1410" stroke-width="7" opacity=".7"/>
+   <path d="M66 216h68" stroke="#e2b65c" stroke-width="2" stroke-dasharray="6 4"/>
+   <ellipse cx="100" cy="42" rx="74" ry="20" fill="#5a2a16"/>
+   <ellipse cx="100" cy="40" rx="68" ry="17" fill="url(#skin)"/>
+   <ellipse cx="100" cy="248" rx="44" ry="7" fill="#4a2010"/>
+   <path d="M44 120c4 40 20 60 24 100" stroke="#fff" stroke-opacity=".14" stroke-width="7" fill="none" stroke-linecap="round"/>
+  </svg>
+ </button>
+ <div class="dots" aria-hidden="true"><b></b><b></b><b></b></div>
+ <p class="hint">اضغط على الدلوكة 🔊</p>
+</main>
+
+<section id="inv" hidden>
+ <div class="card"><div class="frame">
+  <p class="bism">بسم الله الرحمن الرحيم</p>
+  <p class="ayah">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا ﴾</p>
+  <p class="lead">يسعدنا ويشرّفنا<br>دعوتكم لحضور حفل عشاء زواج</p>
+  <h1 class="names">رامي<span>و</span>رانيا</h1>
+  <svg class="orn" viewBox="0 0 150 14" aria-hidden="true"><path d="M0 7H58M92 7H150" stroke="currentColor" stroke-width="1.2"/><path d="M75 1l6 6-6 6-6-6z" fill="currentColor"/><circle cx="63" cy="7" r="2" fill="currentColor"/><circle cx="87" cy="7" r="2" fill="currentColor"/></svg>
+  <div class="date"><span class="side">الخميس</span><span class="day">31</span><span class="side">ديسمبر 2026</span></div>
+  <p class="time">دعوة عشاء</p>
+  <div class="count">
+   <div><b id="cd-d">0</b><small>يوم</small></div>
+   <div><b id="cd-h">0</b><small>ساعة</small></div>
+   <div><b id="cd-m">0</b><small>دقيقة</small></div>
+   <div><b id="cd-s">0</b><small>ثانية</small></div>
+  </div>
+  <div class="btns">
+   <a class="btn" href="https://maps.app.goo.gl/eSt7BwVbvcsfbZvC7" target="_blank" rel="noopener">📍 موقع الصالة</a>
+   <a class="btn alt" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=%D8%B9%D8%B4%D8%A7%D8%A1+%D8%B2%D9%88%D8%A7%D8%AC+%D8%B1%D8%A7%D9%85%D9%8A+%D9%88%D8%B1%D8%A7%D9%86%D9%8A%D8%A7&dates=20261231/20270101&location=https%3A%2F%2Fmaps.app.goo.gl%2FeSt7BwVbvcsfbZvC7" target="_blank" rel="noopener">أضف للتقويم</a>
+  </div>
+  <p class="close">بحضوركم تكتمل فرحتنا</p>
+ </div></div>
+</section>
+<div class="foot" id="foot" hidden><button class="again" id="again">اضرب الدلوكة من جديد</button></div>
+<div class="confetti" id="conf" aria-hidden="true"></div>
+<button class="music" id="music" hidden>🔊 الأغنية شغالة</button>
+<audio id="song" src="song.mp3" loop preload="auto"></audio>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const scene=$('scene'),drum=$('drum'),line=$('line'),inv=$('inv'),foot=$('foot'),conf=$('conf'),mBtn=$('music');
+const dots=[...document.querySelectorAll('.dots b')];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const msgs=['دُق… دُق… في فرح جاي! 🥁','والفرح دا ما بيكمل إلا بيكم…','يلا… افتح الدعوة! 🎉'];
+let n=0,ac=null,busy=false,playing=false;
+
+const thump=k=>{
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();
+    o.type='sine';o.frequency.setValueAtTime(170+k*15,t);o.frequency.exponentialRampToValueAtTime(55,t+.35);
+    g.gain.setValueAtTime(.9,t);g.gain.exponentialRampToValueAtTime(.001,t+.45);
+    o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.5);
+    const len=Math.floor(ac.sampleRate*.06),buf=ac.createBuffer(1,len,ac.sampleRate),d=buf.getChannelData(0);
+    for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*(1-i/len);
+    const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g2=ac.createGain();
+    f.type='bandpass';f.frequency.value=1800;g2.gain.value=.35;
+    s.buffer=buf;s.connect(f).connect(g2).connect(ac.destination);s.start(t);
+  }catch(e){}
+};
+
+const song=$('song');
+const startSong=()=>{
+  try{
+    const p=song.play();
+    if(p&&p.then)p.then(()=>{playing=true;mBtn.hidden=false;mBtn.textContent='🔊 الأغنية شغالة';}).catch(()=>{playing=false;mBtn.hidden=false;mBtn.textContent='🔈 شغّل الأغنية';});
+  }catch(e){}
+};
+const stopSong=()=>{song.pause();playing=false;mBtn.textContent='🔈 شغّل الأغنية';};
+mBtn.addEventListener('click',()=>playing?stopSong():startSong());
+
+const ring=()=>{const r=document.createElement('span');r.className='ring';drum.appendChild(r);setTimeout(()=>r.remove(),950)};
+const confetti=()=>{
+  if(reduce)return;
+  const cols=['#e2b65c','#a8321f','#f7eedb','#d9762f','#ffd27a'];let h='';
+  for(let i=0;i<70;i++)h+=`<i style="left:${Math.random()*100}%;background:${cols[i%5]};--x:${(Math.random()*160-80).toFixed(0)}px;--r:${(Math.random()*900).toFixed(0)}deg;--d:${(2.2+Math.random()*1.8).toFixed(2)}s;--w:${(Math.random()*.6).toFixed(2)}s"></i>`;
+  conf.innerHTML=h;setTimeout(()=>conf.innerHTML='',4800);
+};
+
+drum.addEventListener('click',()=>{
+  if(busy||n>=3)return;
+  thump(n);ring();
+  drum.classList.remove('hit');void drum.offsetWidth;drum.classList.add('hit');
+  dots[n].classList.add('on');
+  line.innerHTML='<span></span>';line.firstChild.textContent=msgs[n];
+  n++;
+  if(n===3){
+    busy=true;
+    startSong();
+    setTimeout(()=>scene.classList.add('gone'),reduce?0:900);
+    setTimeout(()=>{
+      scene.hidden=true;scene.classList.remove('gone');inv.hidden=false;foot.hidden=false;window.scrollTo(0,0);
+      requestAnimationFrame(()=>requestAnimationFrame(()=>inv.classList.add('open')));
+      confetti();
+    },reduce?0:1550);
+  }
+});
+
+$('again').addEventListener('click',()=>{
+  stopSong();song.currentTime=0;mBtn.hidden=true;
+  inv.classList.remove('open');inv.hidden=true;foot.hidden=true;scene.hidden=false;
+  n=0;busy=false;dots.forEach(d=>d.classList.remove('on'));
+  line.innerHTML='<span>اضرب الدلوكة ٣ مرات…</span>';
+});
+
+const target=new Date('2026-12-31T00:00:00+03:00').getTime();
+const pad=v=>String(v).padStart(2,'0');
+const tick=()=>{
+  let s=Math.max(0,Math.floor((target-Date.now())/1000));
+  const d=Math.floor(s/86400);s%=86400;
+  $('cd-d').textContent=d;$('cd-h').textContent=pad(Math.floor(s/3600));
+  $('cd-m').textContent=pad(Math.floor(s%3600/60));$('cd-s').textContent=pad(s%60);
+};
+tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
